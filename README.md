@@ -6,7 +6,7 @@ Students
 Courses
 Enrollments
 
-How to compile and run:
+How to compile and run?:
 To complile please run command javac Main.java
 to Run please run command java Main
 
